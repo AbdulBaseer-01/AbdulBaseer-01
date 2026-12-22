@@ -1,87 +1,37 @@
+<p align="center"><picture><source media="(max-width: 600px)" srcset="./assets/header-narrow.svg" /><img src="./assets/header.svg" width="100%" alt="Mohammad Abdul Baseer. Software, AI and systems. Computer Science undergraduate in Hyderabad, India." /></picture></p>
 
-<div align="center">
+<p align="center"><picture><source media="(max-width: 600px)" srcset="./assets/title-recognition-narrow.svg" /><img src="./assets/title-recognition.svg" width="100%" alt="Recognition" /></picture></p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=200&color=0:080808,35:17131d,70:211b29,100:080808&text=ABDUL%20BASEER&fontSize=48&fontColor=c9c3d1&fontAlignY=45&desc=SOFTWARE%20%2F%20AI%20%2F%20SYSTEMS&descSize=13&descAlignY=68&descColor=827b8d&animation=fadeIn" />
+<p align="center"><a href="https://github.com/AbdulBaseer-01/ledgerline"><picture><source media="(max-width: 600px)" srcset="./assets/ledgerline-narrow.svg" /><img src="./assets/ledgerline.svg" width="100%" alt="Ledgerline: 1st place, HackRevolution-25, Team BYTE Masters. Forecasts demand per product and location, then turns it into reorder points, stockout dates and purchase orders." /></picture></a></p>
 
-<br/>
+<p align="center"><a href="https://github.com/AbdulBaseer-01/paar-ciphercop26"><picture><source media="(max-width: 600px)" srcset="./assets/paar-narrow.svg" /><img src="./assets/paar.svg" width="100%" alt="PAAR: Finalist, CipherCop 2026, Team BYTE Masters. District flood and heatwave response for Bhadradri Kothagudem: a command centre plus citizen and field-worker apps." /></picture></a></p>
 
-<sub>Computer Science undergraduate · Hyderabad, India</sub>
+<p align="center"><a href="https://github.com/AbdulBaseer-01/adeno-scan"><picture><source media="(max-width: 600px)" srcset="./assets/adeno-narrow.svg" /><img src="./assets/adeno.svg" width="100%" alt="ADENO-SCAN: Runner-up, DataNYx 2026. Voice-first screening support in English, Hindi and Telugu, with clinical rules, cited evidence and a clinician summary." /></picture></a></p>
 
-<br/><br/>
+<p align="center"><picture><source media="(max-width: 600px)" srcset="./assets/title-work-narrow.svg" /><img src="./assets/title-work.svg" width="100%" alt="Selected work" /></picture></p>
 
-<img src="https://img.shields.io/badge/AI%20ENGINEERING-18141f?style=flat-square&labelColor=0d0b10&color=28222f" />
-<img src="https://img.shields.io/badge/SOFTWARE%20SYSTEMS-18141f?style=flat-square&labelColor=0d0b10&color=28222f" />
-<img src="https://img.shields.io/badge/PRODUCT%20BUILDING-18141f?style=flat-square&labelColor=0d0b10&color=28222f" />
+<p align="center"><a href="https://github.com/AbdulBaseer-01/SIH-26153"><picture><source media="(max-width: 600px)" srcset="./assets/network-narrow.svg" /><img src="./assets/network.svg" width="100%" alt="Network attack forecasting. An LSTM world model that flags traffic drifting from its predicted state." /></picture></a></p>
 
-</div>
+<p align="center"><a href="https://github.com/AbdulBaseer-01/quote-pilot"><picture><source media="(max-width: 600px)" srcset="./assets/quotepilot-narrow.svg" /><img src="./assets/quotepilot.svg" width="100%" alt="QuotePilot. Quotations built from a business’s own products, prices and discounts." /></picture></a></p>
 
----
+<p align="center"><a href="https://github.com/AbdulBaseer-01/qr-dine"><picture><source media="(max-width: 600px)" srcset="./assets/qrdine-narrow.svg" /><img src="./assets/qrdine.svg" width="100%" alt="QR Dine. Table-side QR ordering with a matching restaurant admin, as a prototype." /></picture></a></p>
 
-<div align="center">
+<p align="center"><a href="https://github.com/AbdulBaseer-01/skill-promoters"><picture><source media="(max-width: 600px)" srcset="./assets/skillpromoters-narrow.svg" /><img src="./assets/skillpromoters.svg" width="100%" alt="Skill Promoters. A motion-led redesign concept for a Hyderabad company’s website." /></picture></a></p>
 
-## SELECTED WORK & ACHIEVEMENTS
+<p align="center"><a href="https://github.com/AbdulBaseer-01/raaya-construction"><picture><source media="(max-width: 600px)" srcset="./assets/texo-narrow.svg" /><img src="./assets/texo.svg" width="100%" alt="Texo Prefab World. Website for a prefab and modular building company in Hyderabad." /></picture></a></p>
 
-<sub>Projects built. Competitions entered. Results earned.</sub>
+<p align="center"><picture><source media="(max-width: 600px)" srcset="./assets/title-interests-narrow.svg" /><img src="./assets/title-interests.svg" width="100%" alt="Technical interests" /></picture></p>
 
-</div>
+<p align="center"><picture><source media="(max-width: 600px)" srcset="./assets/interests-narrow.svg" /><img src="./assets/interests.svg" width="100%" alt="Forecasting over time, voice and language, rules around models, interfaces that operate." /></picture></p>
 
-### 🏆 HackRevolution 2025 — 1st Place
+<p align="center"><picture><source media="(max-width: 600px)" srcset="./assets/rules-narrow.svg" /><img src="./assets/rules.svg" width="100%" alt="Choose on validation. Say what is simulated. Keep a human deciding." /></picture></p>
 
-<sub>Ledgerline · AI-Powered Inventory Intelligence</sub>
+<p align="center"><picture><source media="(max-width: 600px)" srcset="./assets/title-stack-narrow.svg" /><img src="./assets/title-stack.svg" width="100%" alt="Tech stack" /></picture></p>
 
-An inventory intelligence platform featuring demand forecasting, stockout risk analysis, and replenishment recommendations.
+<p align="center"><picture><source media="(max-width: 600px)" srcset="./assets/stack-narrow.svg" /><img src="./assets/stack.svg" width="100%" alt="Python, TypeScript, JavaScript, Next.js, React, Expo, Tailwind, GSAP, Framer Motion, FastAPI, Express, PostgreSQL, MongoDB, SQLite, Supabase, scikit-learn, TensorFlow, pandas, Streamlit, XGBoost, LightGBM, Git, Docker." /></picture></p>
 
-<a href="https://github.com/AbdulBaseer-01/ledgerline">
-<img src="https://img.shields.io/badge/VIEW%20LEDGERLINE-211b29?style=for-the-badge&labelColor=0d0b10&color=211b29" />
-</a>
+<p align="center"><picture><source media="(max-width: 600px)" srcset="./assets/title-calendar-narrow.svg" /><img src="./assets/title-calendar.svg" width="100%" alt="Contribution calendar" /></picture></p>
 
----
+<p align="center"><picture><source media="(max-width: 600px)" srcset="./assets/calendar-narrow.svg" /><img src="./assets/calendar.svg" width="100%" alt="Contribution calendar, updated daily" /></picture></p>
 
-### 🏅 CipherCop 2026 — Finalist
-
-<sub>PAAR · AI-Powered Disaster Intelligence & Emergency Response</sub>
-
-A disaster intelligence platform designed for situational awareness, emergency coordination, and field operations.
-
-<a href="https://github.com/AbdulBaseer-01/paar-ciphercop26">
-<img src="https://img.shields.io/badge/VIEW%20PAAR-211b29?style=for-the-badge&labelColor=0d0b10&color=211b29" />
-</a>
-
----
-
-### 🥈 DataNYx 2026 — Runner-up
-
-<sub>ADENO-SCAN · Clinical AI Assistance</sub>
-
-A clinical workflow combining speech processing, AI-powered information retrieval, and clinician advisory tools.
-
-<a href="https://github.com/AbdulBaseer-01/adeno-scan">
-<img src="https://img.shields.io/badge/VIEW%20ADENO--SCAN-211b29?style=for-the-badge&labelColor=0d0b10&color=211b29" />
-</a>
-
----
-
-<div align="center">
-
-## TECHNOLOGIES
-
-<img width="100%" src="https://skillicons.dev/icons?i=python,java,c,js,ts,react,nextjs,nodejs,fastapi,postgres,mongodb,sqlite,git,github,docker&theme=dark&perline=5" />
-
-</div>
-
----
-
-<div align="center">
-<img src="https://skillicons.dev/icons?i=python,java,c,js,ts,react,nextjs,nodejs,fastapi,postgres,mongodb,sqlite,git,github,docker&theme=dark&perline=10" height="32" />
-</div>
-<br/>
-
-<a href="https://github.com/AbdulBaseer-01">
-<img src="https://img.shields.io/badge/GITHUB-211b29?style=flat-square&logo=github&logoColor=c9c3d1&labelColor=0d0b10" />
-</a>
-
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LINKEDIN-211b29?style=flat-square&logo=linkedin&logoColor=c9c3d1&labelColor=0d0b10" />
-</a>
-
-</div>
+<p align="center"><picture><source media="(max-width: 600px)" srcset="./assets/footer-narrow.svg" /><img src="./assets/footer.svg" width="100%" alt="" /></picture></p>
