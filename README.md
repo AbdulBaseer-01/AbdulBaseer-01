@@ -1,142 +1,17 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=220&color=0:050505,40:15121b,75:211b29,100:080808&text=ABDUL%20BASEER&fontSize=54&fontColor=c4bdce&fontAlignY=45&desc=SOFTWARE%20%2F%20AI%20%2F%20SYSTEMS&descSize=13&descAlignY=67&descColor=777080&animation=fadeIn" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=200&color=0:080808,35:17131d,70:211b29,100:080808&text=ABDUL%20BASEER&fontSize=48&fontColor=c9c3d1&fontAlignY=45&desc=SOFTWARE%20%2F%20AI%20%2F%20SYSTEMS&descSize=13&descAlignY=68&descColor=827b8d&animation=fadeIn" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/COMPUTER%20SCIENCE-0d0b10?style=flat-square&labelColor=0d0b10&color=28222f" />
-<img src="https://img.shields.io/badge/HYDERABAD%2C%20INDIA-0d0b10?style=flat-square&labelColor=0d0b10&color=28222f" />
+<sub>Computer Science undergraduate · Hyderabad, India</sub>
 
 <br/><br/>
 
-<sub>Building things at the intersection of software and intelligence.</sub>
-
-</div>
-
----
-
-<table>
-<tr>
-<td width="55%" valign="top">
-
-### ABOUT
-
-Computer Science undergraduate interested in building practical software systems, AI-powered applications, and products that solve real problems.
-
-Currently exploring the space between intelligent systems and software engineering.
-
-</td>
-<td width="45%" valign="top">
-
-### CURRENT FOCUS
-
-- AI engineering
-- Software systems
-- Product development
-- Learning by building
-
-</td>
-</tr>
-</table>
-
----
-
-<div align="center">
-
-### SELECTED WORK
-
-</div>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/01-18141f?style=flat-square&labelColor=18141f&color=18141f" />
-
-### LEDGERLINE
-
-**Inventory Intelligence**
-
-AI-powered inventory platform for demand forecasting, stockout risk analysis, and replenishment recommendations.
-
-<br/>
-
-<img src="https://img.shields.io/badge/PYTHON-25202d?style=flat-square&labelColor=0d0b10" />
-<img src="https://img.shields.io/badge/FASTAPI-25202d?style=flat-square&labelColor=0d0b10" />
-<img src="https://img.shields.io/badge/NEXT.JS-25202d?style=flat-square&labelColor=0d0b10" />
-
-<br/><br/>
-
-<a href="https://github.com/AbdulBaseer-01/ledgerline">↗ Repository</a>
-
-</div>
-
-</td>
-<td width="50%" valign="top">
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/02-18141f?style=flat-square&labelColor=18141f&color=18141f" />
-
-### PAAR
-
-**Disaster Intelligence**
-
-AI-powered disaster intelligence and emergency response platform for situational awareness and field coordination.
-
-<br/>
-
-<img src="https://img.shields.io/badge/NEXT.JS-25202d?style=flat-square&labelColor=0d0b10" />
-<img src="https://img.shields.io/badge/PYTHON-25202d?style=flat-square&labelColor=0d0b10" />
-<img src="https://img.shields.io/badge/MAPLIBRE-25202d?style=flat-square&labelColor=0d0b10" />
-
-<br/><br/>
-
-<a href="https://github.com/AbdulBaseer-01/paar-ciphercop26">↗ Repository</a>
-
-</div>
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/03-18141f?style=flat-square&labelColor=18141f&color=18141f" />
-
-### ADENO-SCAN
-
-**Clinical AI Assistance**
-
-A clinical workflow integrating speech processing, AI-powered information retrieval, and clinician advisory tools.
-
-<br/>
-
-<img src="https://img.shields.io/badge/NEXT.JS-25202d?style=flat-square&labelColor=0d0b10" />
-<img src="https://img.shields.io/badge/FASTAPI-25202d?style=flat-square&labelColor=0d0b10" />
-<img src="https://img.shields.io/badge/GEMINI-25202d?style=flat-square&labelColor=0d0b10" />
-
-<br/><br/>
-
-<a href="https://github.com/AbdulBaseer-01/adeno-scan">↗ Repository</a>
-
-</div>
-
-</td>
-</tr>
-</table>
-
----
-
-<div align="center">
-
-### TECHNOLOGIES
-
-<img src="https://skillicons.dev/icons?i=python,java,c,js,ts,react,nextjs,nodejs,fastapi,postgres,mongodb,sqlite,git,github,docker&theme=dark&perline=8" />
+<img src="https://img.shields.io/badge/AI%20ENGINEERING-18141f?style=flat-square&labelColor=0d0b10&color=28222f" />
+<img src="https://img.shields.io/badge/SOFTWARE%20SYSTEMS-18141f?style=flat-square&labelColor=0d0b10&color=28222f" />
+<img src="https://img.shields.io/badge/PRODUCT%20BUILDING-18141f?style=flat-square&labelColor=0d0b10&color=28222f" />
 
 </div>
 
@@ -144,18 +19,70 @@ A clinical workflow integrating speech processing, AI-powered information retrie
 
 <div align="center">
 
-### GITHUB
+## SELECTED WORK & ACHIEVEMENTS
 
-<img src="https://github-readme-stats.vercel.app/api?username=AbdulBaseer-01&show_icons=true&hide_border=true&bg_color=0d0b10&title_color=827b8d&icon_color=827b8d&text_color=b8b1c2&hide=contribs" width="65%" />
+<sub>Projects built. Competitions entered. Results earned.</sub>
 
-<br/><br/>
+</div>
 
-<a href="https://github.com/AbdulBaseer-01">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20GITHUB-211b29?style=for-the-badge&labelColor=0d0b10&color=211b29" />
+### 🏆 HackRevolution 2025 — 1st Place
+
+<sub>Ledgerline · AI-Powered Inventory Intelligence</sub>
+
+An inventory intelligence platform featuring demand forecasting, stockout risk analysis, and replenishment recommendations.
+
+<a href="https://github.com/AbdulBaseer-01/ledgerline">
+<img src="https://img.shields.io/badge/VIEW%20LEDGERLINE-211b29?style=for-the-badge&labelColor=0d0b10&color=211b29" />
 </a>
 
-<br/><br/>
+---
 
-<sub>Designed in the dark.</sub>
+### 🏅 CipherCop 2026 — Finalist
+
+<sub>PAAR · AI-Powered Disaster Intelligence & Emergency Response</sub>
+
+A disaster intelligence platform designed for situational awareness, emergency coordination, and field operations.
+
+<a href="https://github.com/AbdulBaseer-01/paar-ciphercop26">
+<img src="https://img.shields.io/badge/VIEW%20PAAR-211b29?style=for-the-badge&labelColor=0d0b10&color=211b29" />
+</a>
+
+---
+
+### 🥈 DataNYx 2026 — Runner-up
+
+<sub>ADENO-SCAN · Clinical AI Assistance</sub>
+
+A clinical workflow combining speech processing, AI-powered information retrieval, and clinician advisory tools.
+
+<a href="https://github.com/AbdulBaseer-01/adeno-scan">
+<img src="https://img.shields.io/badge/VIEW%20ADENO--SCAN-211b29?style=for-the-badge&labelColor=0d0b10&color=211b29" />
+</a>
+
+---
+
+<div align="center">
+
+## TECHNOLOGIES
+
+<img width="100%" src="https://skillicons.dev/icons?i=python,java,c,js,ts,react,nextjs,nodejs,fastapi,postgres,mongodb,sqlite,git,github,docker&theme=dark&perline=5" />
+
+</div>
+
+---
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=75&color=0:080808,50:17131d,100:080808&text=BUILT%20IN%20THE%20DARK.&fontSize=16&fontColor=827b8d&fontAlignY=50" />
+
+<br/>
+
+<a href="https://github.com/AbdulBaseer-01">
+<img src="https://img.shields.io/badge/GITHUB-211b29?style=flat-square&logo=github&logoColor=c9c3d1&labelColor=0d0b10" />
+</a>
+
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LINKEDIN-211b29?style=flat-square&logo=linkedin&logoColor=c9c3d1&labelColor=0d0b10" />
+</a>
 
 </div>
