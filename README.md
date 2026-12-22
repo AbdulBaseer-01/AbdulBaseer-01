@@ -72,9 +72,8 @@ A clinical workflow combining speech processing, AI-powered information retrieva
 ---
 
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=75&color=0:080808,50:17131d,100:080808&text=BUILT%20IN%20THE%20DARK.&fontSize=16&fontColor=827b8d&fontAlignY=50" />
-
+<img src="https://skillicons.dev/icons?i=python,java,c,js,ts,react,nextjs,nodejs,fastapi,postgres,mongodb,sqlite,git,github,docker&theme=dark&perline=10" height="32" />
+</div>
 <br/>
 
 <a href="https://github.com/AbdulBaseer-01">
